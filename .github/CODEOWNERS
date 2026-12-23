@@ -1,0 +1,9 @@
+/secure/ @abhnv8-bb1
+*.tf @abhnv8-bb1
+/docs/* @abhnv8-bb1
+/apps/**/config @abhnv8-bb1
+/with\ space/ @abhnv8-bb1
+/inline.txt @abhnv8-bb1 # platform team
+/Case/ @abhnv8-bb1
+**/logs @abhnv8-bb1
+/.github/ @abhnv8-bb1
